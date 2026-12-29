@@ -6,7 +6,7 @@ from pathlib import Path
 
 # ---------- Parameters ----------
 ROOT = Path(__file__).resolve().parent
-INPUT_FASTA = ROOT / "data" / "ecoli_cds.fna"
+INPUT_FASTA = ROOT / "ecoli_cds.fna"
 OUT_DIR = ROOT / "results"
 MIN_LENGTH = 100        # drop sequences shorter than this (bases)
 MAX_N_FRACTION = 0.05   # drop sequences with a larger share of N

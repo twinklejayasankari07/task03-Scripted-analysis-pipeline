@@ -18,7 +18,7 @@ On macOS or Linux, use `python3 pipeline.py`.
 Parameters are at the top of `pipeline.py`.
 
 ## Data
-`data/ecoli_cds.fna` holds the coding sequences of *E. coli* K-12 MG1655,
+`ecoli_cds.fna` holds the coding sequences of *E. coli* K-12 MG1655,
 from NCBI accession NC_000913.3, downloaded 29 December 2026.
 
 ## Decisions
